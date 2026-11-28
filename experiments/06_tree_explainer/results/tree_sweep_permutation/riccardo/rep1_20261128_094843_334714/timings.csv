@@ -1,0 +1,2 @@
+dataset,experiment,explainer,repeat,phase,candidate_id,family,n_estimators,max_depth,status,stability_vectors_seconds,risk_fit_seconds,risk_fit_calls,stability_fit_seconds,stability_fit_calls,shap_seconds,shap_calls,comparison_seconds,comparison_calls,candidate_total_seconds,stability_total_seconds
+riccardo,tree_sweep_permutation,permutation,1,selection,2b0fd3560b96,random_forest,25,8,ok,3707.6282591999043,16.95439415704459,2,28.67926493496634,2,3677.9119466929697,2,0.4240651238942519,1,3727.227813528967,3708.0523243237985

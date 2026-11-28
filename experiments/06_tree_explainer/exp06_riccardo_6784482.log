@@ -1,0 +1,35 @@
+Node: fb21808
+CPU: Model name:                              AMD EPYC 9654 96-Core Processor
+Cores: 1
+Started: Fri Nov 27 23:10:03 MST 2026
+Code commit: 6bb5a1e Add reusable model selection API and upgrade examples
+shap 0.54.1 sklearn 1.8.0
+rf_pool_tree | riccardo | repeat 1 -> results/exp06/rf_pool_tree/riccardo/rep1_20261127_231019_279942
+  selection random_forest     trees=200 SHAP=0.17s stability=16.47s
+  selection random_forest     trees=400 SHAP=0.44s stability=49.47s
+  selection random_forest     trees=600 SHAP=0.53s stability=75.92s
+  selection random_forest     trees=600 SHAP=0.25s stability=143.43s
+  selection random_forest     trees=400 SHAP=0.53s stability=173.90s
+  selection random_forest     trees=600 SHAP=0.41s stability=237.03s
+  final     random_forest     trees=400 SHAP=0.33s stability=61.11s
+  final     random_forest     trees=600 SHAP=0.59s stability=95.51s
+done
+tree_sweep_tree | riccardo | repeat 1 -> results/exp06/tree_sweep_tree/riccardo/rep1_20261127_233420_912879
+  selection random_forest     trees=25 SHAP=0.13s stability=28.71s
+  selection random_forest     trees=100 SHAP=0.16s stability=57.89s
+  selection random_forest     trees=400 SHAP=0.50s stability=177.12s
+  final     random_forest     trees=400 SHAP=0.56s stability=223.88s
+done
+rf_pool_permutation | riccardo | repeat 1 -> results/exp06/rf_pool_permutation/riccardo/rep1_20261127_234800_945442
+  selection random_forest     trees=200 SHAP=4086.89s stability=4105.59s
+  selection random_forest     trees=400 SHAP=4353.79s stability=4408.88s
+  selection random_forest     trees=600 SHAP=4207.82s stability=4290.70s
+  selection random_forest     trees=600 SHAP=4164.01s stability=4320.21s
+  selection random_forest     trees=400 SHAP=3838.36s stability=4024.71s
+  selection random_forest     trees=600 SHAP=4132.57s stability=4389.05s
+  final     random_forest     trees=400 SHAP=4777.84s stability=4846.14s
+  final     random_forest     trees=600 SHAP=4894.32s stability=5001.65s
+done
+tree_sweep_permutation | riccardo | repeat 1 -> results/exp06/tree_sweep_permutation/riccardo/rep1_20261128_094843_334714
+  selection random_forest     trees=25 SHAP=3677.91s stability=3708.05s
+[2026-11-28T11:10:25.069] error: *** JOB 6784482 ON fb21808 CANCELLED AT 2026-11-28T11:10:25 DUE TO TIME LIMIT ***

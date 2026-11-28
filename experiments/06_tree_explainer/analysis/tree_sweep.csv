@@ -6,6 +6,7 @@ breast_cancer,permutation,200,3,1.2522,1.2424,1.2658
 breast_cancer,permutation,400,3,2.1922,2.1854,2.2034
 breast_cancer,permutation,600,3,3.1751,3.171,3.2213
 breast_cancer,permutation,800,3,4.0472,4.0313,4.0907
+riccardo,permutation,25,1,3677.9119,3677.9119,3677.9119
 spambase,permutation,25,3,0.7894,0.7816,0.8041
 spambase,permutation,50,3,1.1139,1.1129,1.1511
 spambase,permutation,100,3,1.5496,1.5243,1.587

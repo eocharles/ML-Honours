@@ -1,0 +1,4 @@
+dataset,task,outer_fold,selector,candidate_id,risk_threshold,eligible_candidates,outer_test_loss,magnitude_disagreement,rank_agreement,top_k_agreement,raw_mean_standard_deviation,mean_total_attribution,perturbations,family
+riccardo,classification,0,risk_only,99c56a33fdd7,0.07185291329266463,6,0.05545842766544082,0.5157281648758802,0.282451302920806,0.0,8.715976552607155e-05,0.7261394734000293,2,random_forest
+riccardo,classification,0,stable_5pct,d35d29df0546,0.07544555895729786,2,0.04526565102332576,0.4246068466491924,0.3523998865573663,0.0,7.549663984971086e-05,0.7604668917818502,2,random_forest
+riccardo,classification,0,knee,d35d29df0546,0.07413294422853609,4,0.04526565102332576,0.4246068466491924,0.3523998865573663,0.0,7.549663984971086e-05,0.7604668917818502,2,random_forest
