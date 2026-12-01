@@ -30,6 +30,9 @@ The experiments reuse the model, SHAP, stability and selection code from the sup
 - **[05_phase2](experiments/05_phase2)**: Dania's three Phase 2 requests on Fir, breast_cancer and spambase: timing breakdown with medians and ranges, SHAP time vs number of trees, and Brier loss vs disagreement with stability cost and selected models.
 - **[04_fir_timing](experiments/04_fir_timing)**: the same timing runs on the Fir cluster (1 core, AMD EPYC 9655), with a laptop vs Fir comparison.
 
+### Phase 3 (started)
+- **[07_phase3_baseline](experiments/07_phase3_baseline)**: Phase 3 baseline. Screen candidates by loss, then run stability checks only on those within the tolerance. Replayed on the experiment 05 and 06 results: saves 29-71% of search time with the same picks.
+
 ## Notes
 - All timing values are in **seconds of compute time**, not SHAP values. Stability is measured by `magnitude_disagreement` (lower is more stable).
 - Classification and regression results are kept separate.
